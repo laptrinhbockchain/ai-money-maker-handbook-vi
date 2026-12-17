@@ -23,12 +23,12 @@ Chúng tôi hoan nghênh mọi người đóng góp các nghiên cứu điển h
 Lưu lượng truy cập mạng xã hội là con đường dễ tiếp cận nhất để sử dụng AI trong các công việc làm thêm hiện nay.
 
 ## Danh sách tài nguyên thường dùng
-🌍 [Bộ công nghệ để đưa sản phẩm ra thị trường quốc tế](https://github.com/XiaomingX/indie-hacker-tools-plus)
-🤖 [Sổ tay nguyên tắc kiếm tiền bằng AI](https://github.com/XiaomingX/ai-money-maker-handbook)
-🛠️ [Tự xây dựng X của riêng bạn](https://github.com/XiaomingX/build-your-own-xxx)
-📋 [1.000 dự án của nhà phát triển độc lập Trung Quốc](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
-📋 [100k-us-domains: bộ dữ liệu các trang danh mục AI](https://github.com/XiaomingX/100k-us-domains)
-🧠 [Tuyển tập prompt Qwen xuất sắc có độ bao phủ rộng nhất thế giới](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
+- 🌍 [Bộ công nghệ để đưa sản phẩm ra thị trường quốc tế](https://github.com/XiaomingX/indie-hacker-tools-plus)
+- 🤖 [Sổ tay nguyên tắc kiếm tiền bằng AI](https://github.com/XiaomingX/ai-money-maker-handbook)
+- 🛠️ [Tự xây dựng X của riêng bạn](https://github.com/XiaomingX/build-your-own-xxx)
+- 📋 [1.000 dự án của nhà phát triển độc lập Trung Quốc](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
+- 📋 [100k-us-domains: bộ dữ liệu các trang danh mục AI](https://github.com/XiaomingX/100k-us-domains)
+- 🧠 [Tuyển tập prompt Qwen xuất sắc có độ bao phủ rộng nhất thế giới](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
 
 # Tuyển tập bài viết dành cho các đồng sáng lập startup ở giai đoạn 0–1 tuổi
 1. [Chỉ số MAU là gì, ARR và PMF là gì](https://blog.csdn.net/2408_89348881/article/details/154359112)
