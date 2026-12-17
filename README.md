@@ -64,10 +64,10 @@ Lưu lượng truy cập mạng xã hội là con đường dễ tiếp cận nh
 31. [Tham vọng dài hạn — xây dựng uy tín kinh doanh dựa trên sự chính trực](https://juejin.cn/post/7574584245152399411)
 
 # Tuyển tập bài viết thuộc loạt “Cẩm nang kiếm tiền nghề tay trái cho lập trình viên”
-1. [Chương 443: Xây dựng công cụ hỗ trợ sáng tạo nội dung hình ảnh và chữ bằng AI để thu phí thuê bao](程序员的副业赚钱宝典/ch0443.md)
-2. [Chương 444: Cài đặt OpenClaw và Claude Code theo yêu cầu khách hàng để thu phí dịch vụ](程序员的副业赚钱宝典/ch0444.md)
-3. [Chương 445: Xây dựng website giao nhận hàng quốc tế để thu chênh lệch giá và phí dịch vụ](程序员的副业赚钱宝典/ch0445.md)
-4. [Chương 446: Dùng Agent kết nối API quảng cáo nước ngoài để nhận hoa hồng cao](程序员的副业赚钱宝典/ch0446.md)
+1. [Chương 443: Xây dựng công cụ hỗ trợ sáng tạo nội dung hình ảnh và chữ bằng AI để thu phí thuê bao](nghe-tay-trai-lap-trinh-vien/ch0443.md)
+2. [Chương 444: Cài đặt OpenClaw và Claude Code theo yêu cầu khách hàng để thu phí dịch vụ](nghe-tay-trai-lap-trinh-vien/ch0444.md)
+3. [Chương 445: Xây dựng website giao nhận hàng quốc tế để thu chênh lệch giá và phí dịch vụ](nghe-tay-trai-lap-trinh-vien/ch0445.md)
+4. [Chương 446: Dùng Agent kết nối API quảng cáo nước ngoài để nhận hoa hồng cao](nghe-tay-trai-lap-trinh-vien/ch0446.md)
 
 ## Những ý tưởng kiếm tiền từ công nghệ AI
 ### Một số nhận thức về kiếm tiền bằng công nghệ

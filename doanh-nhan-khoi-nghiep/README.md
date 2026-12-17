@@ -1,4 +1,4 @@
-# awesome-startup (Tuyển chọn tài nguyên khởi nghiệp)
+# Doanh nhân khởi nghiệp
 
 Dưới đây là những sách, video, khóa học và công cụ chất lượng về khởi nghiệp, giúp bạn xây dựng dự án của riêng mình từ con số không.
 
