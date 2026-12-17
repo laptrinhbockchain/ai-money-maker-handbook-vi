@@ -69,6 +69,9 @@ Lưu lượng truy cập mạng xã hội là con đường dễ tiếp cận nh
 3. [Chương 445: Xây dựng website giao nhận hàng quốc tế để thu chênh lệch giá và phí dịch vụ](nghe-tay-trai-lap-trinh-vien/ch0445.md)
 4. [Chương 446: Dùng Agent kết nối API quảng cáo nước ngoài để nhận hoa hồng cao](nghe-tay-trai-lap-trinh-vien/ch0446.md)
 
+> [!TIP]
+> Nếu bạn là một lập trình viên, nên đọc hết cuốn sách này: [Nghề tay trái cho lập trình viên](nghe-tay-trai-lap-trinh-vien/README.md)
+
 ## Những ý tưởng kiếm tiền từ công nghệ AI
 ### Một số nhận thức về kiếm tiền bằng công nghệ
 - **Hãy tập trung vào một lĩnh vực cụ thể thay vì một nền tảng đa năng**: Tập trung vào lĩnh vực cụ thể sẽ dễ nổi bật hơn so với xây nền tảng đa năng.
